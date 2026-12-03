@@ -1,0 +1,12 @@
+{
+  "name": "hud-fmr-pilot",
+  "private": true,
+  "type": "module",
+  "workspaces": ["apps/*", "packages/*", "pipeline"],
+  "scripts": {
+    "db:migrate": "npm run migrate -w packages/db",
+    "p:seed-geo": "npm run seed-geo -w pipeline",
+    "p:hud-test": "npm run hud-test -w pipeline",
+    "p:fmrhist-inspect": "npm run fmrhist-inspect -w pipeline"
+  }
+}

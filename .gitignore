@@ -1,0 +1,6 @@
+node_modules
+.env
+raw/*
+!raw/.gitkeep
+pipeline/out/*
+!pipeline/out/.gitkeep
